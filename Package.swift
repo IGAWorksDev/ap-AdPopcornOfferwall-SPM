@@ -5,7 +5,7 @@ import PackageDescription
 let package = Package(
     name: "AdPopcornOfferwall",
     platforms: [
-        .iOS(.v12)
+        .iOS(.v15)
     ],
     products: [
         .library(name: "AdPopcornOfferwall", targets: ["AdPopcornOfferwall"]),
@@ -15,8 +15,8 @@ let package = Package(
         // AdPopcornOfferwall.bundle (resources) is embedded in the framework.
         .binaryTarget(
             name: "AdPopcornOfferwall",
-            url: "https://github.com/IGAWorksDev/AdPopcornOfferwall-iOS/releases/download/5.2.3/AdPopcornOfferwall.xcframework.zip",
-            checksum: "687ce325b64f7c1c47d1fa0c28c62905f9fad4b086b99bc0463b22634e076242"
+            url: "https://github.com/IGAWorksDev/AdPopcornOfferwall-iOS/releases/download/5.2.4/AdPopcornOfferwall.xcframework.zip",
+            checksum: "3c8a5332710620c475ac5906e7d2423b396244ec03eb6ec8ed95cf801b4017ea"
         ),
     ]
 )
