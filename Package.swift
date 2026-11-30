@@ -15,8 +15,8 @@ let package = Package(
         // AdPopcornOfferwall.bundle (resources) is embedded in the framework.
         .binaryTarget(
             name: "AdPopcornOfferwall",
-            url: "https://github.com/IGAWorksDev/AdPopcornOfferwall-iOS/releases/download/5.2.4/AdPopcornOfferwall.xcframework.zip",
-            checksum: "3c8a5332710620c475ac5906e7d2423b396244ec03eb6ec8ed95cf801b4017ea"
+            url: "https://github.com/IGAWorksDev/AdPopcornOfferwall-iOS/releases/download/5.2.5/AdPopcornOfferwall.xcframework.zip",
+            checksum: "f2ce310b429d07a235492251b1e2470be890cf92750d2b1c12439561e1f6957b"
         ),
     ]
 )
